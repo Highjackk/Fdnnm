@@ -3,5 +3,38 @@
   "temporaryAdmins": {},
   "adminHistory": [],
   "defaultMaxKicks": 5,
-  "version": "2.0.0"
+  "version": "3.0.0",
+  "adminStats": {},
+  "adminPermissions": {
+    "100057807926727": {
+      "role": "Super Admin",
+      "permissions": [
+        "kick",
+        "ban",
+        "mute",
+        "warn",
+        "manage_admins",
+        "manage_commands",
+        "manage_settings",
+        "view_logs",
+        "clear_cache",
+        "restart_bot"
+      ],
+      "level": 999
+    }
+  },
+  "adminLogs": [
+    {
+      "action": "SYSTEM_INIT",
+      "timestamp": "2024-03-04T00:00:00Z",
+      "message": "System initialized with v3.0.0"
+    }
+  ],
+  "settings": {
+    "maxAdmins": 100,
+    "maxTempAdminDuration": 1440,
+    "defaultKickLimit": 5,
+    "autoCleanupExpired": true,
+    "logRetentionDays": 30
+  }
 }
